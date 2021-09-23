@@ -14,3 +14,33 @@ Environment.SANDBOX
 Environment.PRODUCTION
 
 ```
+
+## Extending `PrizeoutActivity` 
+
+The quickest way to get up and running is to extend `PrizeoutActivity` and pass in your credentials and associated runtime information. Our package includes a fragment that will render everything you need as well. A simple implementation would look as follows: 
+
+```kotlin
+class SecondFragment : PrizeoutActivity(Credentials(
+    sessionId="8",
+    partnerId="298dad54-4d58-4aba-a374-636ec1c8c991",
+    apiKey="9c561f2285c1e4142ab41fa4de67b3f1",
+    userId="123",
+    email="test@prizeout.com",
+    balanceBin=BalanceBin.MIN100000_MAX250000,
+    environment=Environment.SANDBOX
+)) {
+    override fun onInit() {
+        //Handle any startup related operations
+    }
+
+    override fun onClose() {
+        //Handle the navigation that should occur when the widget is closed 
+    }
+
+}
+```
+
+
+
+
+
