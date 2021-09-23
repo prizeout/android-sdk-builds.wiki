@@ -8,7 +8,7 @@ There are various ways to integrate our widget into your application, your imple
 
 Prizeout will provide you with two sets of credentials, your initial testing credentials will be for the `sandbox` environment and once all your integration and testing work is completed you will be provided `production` credentials. Environments for all Prizeout native resources can be set with the `Environment` enum; 
 
-```kotlin
+``` kotlin
 
 Environment.SANDBOX
 Environment.PRODUCTION
@@ -19,7 +19,7 @@ Environment.PRODUCTION
 
 The quickest way to get up and running is to extend `PrizeoutActivity` and pass in your credentials and associated runtime information. Our package includes a fragment that will render everything you need as well. A simple implementation would look as follows: 
 
-```kotlin
+``` kotlin
 class SecondFragment : PrizeoutActivity(Credentials(
     sessionId="8",
     partnerId="298dad54-4d58-4aba-a374-636ec1c8c991",
@@ -44,7 +44,7 @@ class SecondFragment : PrizeoutActivity(Credentials(
 If you would prefer to pass across a range for your users balance you can do so with balance bins or by directly passing `blanceMin` and `balanceMax` working off the previous example you would switch it to one of the following:
 
 directly passing `balanceMin` and `balanceMax`:
-```kotlin
+``` kotlin
 class SecondFragment : PrizeoutActivity(Credentials(
     sessionId="8",
     partnerId="298dad54-4d58-4aba-a374-636ec1c8c991",
@@ -71,7 +71,7 @@ class SecondFragment : PrizeoutActivity(Credentials(
 ```
 
 For reference the following balance bins have been pre-configured
-```kotlin
+``` kotlin
 BalanceBin.MIN000_MAX10000
 BalanceBin.MIN10000_MAX25000
 BalanceBin.MIN25000_MAX50000
