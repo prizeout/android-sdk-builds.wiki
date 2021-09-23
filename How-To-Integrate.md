@@ -84,4 +84,5 @@ BalanceBin.MIN2500000_MAX5000000
 BalanceBin.MIN5000000_MAX_UNLIMITED
 ```
 
+You can use `BalanceBin.getRangeForBalance(balance: Int)` to easily resolve the balance bin for a given balance. 
 
