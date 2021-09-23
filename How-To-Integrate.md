@@ -70,5 +70,18 @@ class SecondFragment : PrizeoutActivity(Credentials(
 )){...}
 ```
 
+For reference the following balance bins have been pre-configured
+```kotlin
+BalanceBin.MIN000_MAX10000
+BalanceBin.MIN10000_MAX25000
+BalanceBin.MIN25000_MAX50000
+BalanceBin.MIN50000_MAX100000
+BalanceBin.MIN100000_MAX250000
+BalanceBin.MIN250000_MAX500000
+BalanceBin.MIN500000_MAX1000000
+BalanceBin.MIN1000000_MAX2500000
+BalanceBin.MIN2500000_MAX5000000
+BalanceBin.MIN5000000_MAX_UNLIMITED
+```
 
 
