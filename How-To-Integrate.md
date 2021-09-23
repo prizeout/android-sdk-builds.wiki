@@ -26,7 +26,7 @@ class SecondFragment : PrizeoutActivity(Credentials(
     apiKey="9c561f2285c1e4142ab41fa4de67b3f1",
     userId="123",
     email="test@prizeout.com",
-    balanceBin=BalanceBin.MIN100000_MAX250000,
+    balance=2000
     environment=Environment.SANDBOX
 )) {
     override fun onInit() {
