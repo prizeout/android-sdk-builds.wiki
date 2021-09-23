@@ -67,7 +67,7 @@ class SecondFragment : PrizeoutActivity(Credentials(
     email="test@prizeout.com",
     balanceBin=BalanceBin.MIN1000000_MAX2500000,
     environment=Environment.SANDBOX
-){...}
+)){...}
 ```
 
 
