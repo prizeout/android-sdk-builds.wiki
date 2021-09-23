@@ -40,7 +40,35 @@ class SecondFragment : PrizeoutActivity(Credentials(
 }
 ```
 
+#### Using Balance Bins 
+If you would prefer to pass across a range for your users balance you can do so with balance bins or by directly passing `blanceMin` and `balanceMax` working off the previous example you would switch it to one of the following:
 
+directly passing `balanceMin` and `balanceMax`:
+```kotlin
+class SecondFragment : PrizeoutActivity(Credentials(
+    sessionId="8",
+    partnerId="298dad54-4d58-4aba-a374-636ec1c8c991",
+    apiKey="9c561f2285c1e4142ab41fa4de67b3f1",
+    userId="123",
+    email="test@prizeout.com",
+    balanceMin=0, 
+    balanceMax=50000,
+    environment=Environment.SANDBOX
+)){...}
+```
+
+using our pre-configured balance bins
+```kotlin
+class SecondFragment : PrizeoutActivity(Credentials(
+    sessionId="8",
+    partnerId="298dad54-4d58-4aba-a374-636ec1c8c991",
+    apiKey="9c561f2285c1e4142ab41fa4de67b3f1",
+    userId="123",
+    email="test@prizeout.com",
+    balanceBin=BalanceBin.MIN1000000_MAX2500000,
+    environment=Environment.SANDBOX
+){...}
+```
 
 
 
