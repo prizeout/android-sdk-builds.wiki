@@ -22,8 +22,8 @@ The quickest way to get up and running is to extend `PrizeoutActivity` and pass 
 ``` kotlin
 class SecondFragment : PrizeoutActivity(Credentials(
     sessionId="8",
-    partnerId="298dad54-4d58-4aba-a374-636ec1c8c991",
-    apiKey="9c561f2285c1e4142ab41fa4de67b3f1",
+    partnerId="298dad54-4d58-4aba-a374-587ec1c8c111",
+    apiKey="9c561f2285c1e5555ab98fa4de67b3f5",
     userId="123",
     email="test@prizeout.com",
     balance=2000
@@ -47,8 +47,8 @@ directly passing `balanceMin` and `balanceMax`:
 ``` kotlin
 class SecondFragment : PrizeoutActivity(Credentials(
     sessionId="8",
-    partnerId="298dad54-4d58-4aba-a374-636ec1c8c991",
-    apiKey="9c561f2285c1e4142ab41fa4de67b3f1",
+    partnerId="298dad54-4d58-4aba-a374-587ec1c8c111",
+    apiKey="9c561f2285c1e5555ab98fa4de67b3f5",
     userId="123",
     email="test@prizeout.com",
     balanceMin=0, 
@@ -61,8 +61,8 @@ using our pre-configured balance bins
 ```kotlin
 class SecondFragment : PrizeoutActivity(Credentials(
     sessionId="8",
-    partnerId="298dad54-4d58-4aba-a374-636ec1c8c991",
-    apiKey="9c561f2285c1e4142ab41fa4de67b3f1",
+    partnerId="298dad54-4d58-4aba-a374-587ec1c8c111",
+    apiKey="9c561f2285c1e5555ab98fa4de67b3f5",
     userId="123",
     email="test@prizeout.com",
     balanceBin=BalanceBin.MIN1000000_MAX2500000,
